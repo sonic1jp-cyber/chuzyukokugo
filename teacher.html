@@ -285,6 +285,34 @@
     .career { padding: 24px 22px; }
   }
 
+  /* 合格実績 */
+  .results-lead { font-size: 13.5px; color: var(--text-sub); margin-bottom: 16px; }
+  .results {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 8px 32px;
+  }
+  .result-year { padding: 24px 0; border-bottom: 1px solid var(--line); }
+  .result-year:last-child { border-bottom: 0; }
+  .result-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 14px; }
+  .result-label { font-family: var(--serif); font-size: 17px; font-weight: 700; color: var(--navy); letter-spacing: 0.04em; }
+  .result-total { font-size: 13px; color: var(--text-sub); }
+  .result-list { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+  .result-list li {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--bg-soft);
+    border-radius: 6px;
+    padding: 5px 12px;
+  }
+  .result-list b { margin-left: 8px; color: var(--navy-2); font-weight: 700; }
+  @media (max-width: 600px) {
+    .results { padding: 4px 20px; }
+    .result-list li { font-size: 13px; padding: 4px 10px; }
+  }
+
   /* Pillars (指導方針) */
   .principles {
     display: grid;
@@ -529,6 +557,72 @@
       <div class="career-item">
         <div class="career-period">現在</div>
         <div class="career-text"><strong>模試作成 ／ オンライン家庭教師</strong>として活動<br>動画授業コース、note記事販売、AIチャットなどを通じて、より多くのご家庭に学びを届けています</div>
+      </div>
+    </div>
+
+    <h3 class="career-heading" id="results">合格実績</h3>
+    <p class="results-lead">オンライン家庭教師で指導した生徒の合格校です。校名の横の数字は合格数です。</p>
+    <div class="results">
+      <div class="result-year">
+        <div class="result-head"><span class="result-label">2025年度</span><span class="result-total">合計8名</span></div>
+        <ul class="result-list">
+          <li>慶應湘南藤沢（SFC）<b>1</b></li>
+          <li>本郷<b>1</b></li>
+          <li>法政<b>1</b></li>
+          <li>神大附属<b>1</b></li>
+          <li>攻玉社<b>1</b></li>
+          <li>成城<b>1</b></li>
+          <li>都市大等々力<b>1</b></li>
+          <li>都市大付属<b>1</b></li>
+          <li>高輪<b>1</b></li>
+          <li>埼玉栄<b>1</b></li>
+          <li>長崎日大<b>1</b></li>
+          <li>栄東（難関）<b>1</b></li>
+          <li>佐久長聖<b>3</b></li>
+          <li>高田（三重県）<b>1</b></li>
+          <li>専修大学松戸<b>1</b></li>
+          <li>自修館<b>1</b></li>
+          <li>関東学院<b>1</b></li>
+          <li>桐蔭<b>1</b></li>
+        </ul>
+      </div>
+      <div class="result-year">
+        <div class="result-head"><span class="result-label">2024年度</span><span class="result-total">合計7名</span></div>
+        <ul class="result-list">
+          <li>駒場東邦<b>1</b></li>
+          <li>本郷<b>1</b></li>
+          <li>農大一<b>1</b></li>
+          <li>山脇学園<b>1</b></li>
+          <li>開智所沢<b>1</b></li>
+          <li>高輪<b>1</b></li>
+          <li>サレジオ<b>1</b></li>
+          <li>都市大付属<b>1</b></li>
+          <li>栄東<b>2</b></li>
+          <li>実践女子<b>1</b></li>
+          <li>盛岡白百合<b>1</b></li>
+          <li>流経大柏<b>1</b></li>
+          <li>大宮開成<b>1</b></li>
+          <li>清風<b>1</b></li>
+          <li>千葉日大<b>1</b></li>
+        </ul>
+      </div>
+      <div class="result-year">
+        <div class="result-head"><span class="result-label">2021〜2023年度</span><span class="result-total">合計8名</span></div>
+        <ul class="result-list">
+          <li>駒場東邦<b>1</b></li>
+          <li>浦和明の星<b>1</b></li>
+          <li>愛光学園（愛媛県）<b>1</b></li>
+          <li>本郷<b>1</b></li>
+          <li>神大附属<b>1</b></li>
+          <li>淑徳与野<b>1</b></li>
+          <li>城北<b>1</b></li>
+          <li>栄東（東大）<b>1</b></li>
+          <li>世田谷学園<b>1</b></li>
+          <li>桐光学園<b>2</b></li>
+          <li>開智（先端1）<b>1</b></li>
+          <li>開智（先端A）<b>1</b></li>
+          <li>佐久長聖<b>1</b></li>
+        </ul>
       </div>
     </div>
   </div>
